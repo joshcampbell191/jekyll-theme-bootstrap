@@ -162,7 +162,6 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  base64 (~> 0.3.0)
   bigdecimal (~> 4.1)
   http_parser.rb (~> 0.6.0)
   jekyll-feed (~> 0.12)

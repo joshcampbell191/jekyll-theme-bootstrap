@@ -37,7 +37,9 @@ gem "wdm", "~> 0.1", :platforms => [:mingw, :x64_mingw, :mswin]
 # do not have a Java counterpart.
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
+# Base64 is required for encoding and decoding binary data.
+gem "base64" if ENV["JEKYLL_VERSION"] == "~> 3.9"
+gem "kramdown-parser-gfm" if ENV["JEKYLL_VERSION"] == "~> 3.9"
+
 # BigDecimal is required for precise decimal arithmetic.
 gem "bigdecimal", "~> 4.1"
-
-gem "base64", "~> 0.3.0"
