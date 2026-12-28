@@ -39,3 +39,5 @@ gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 # BigDecimal is required for precise decimal arithmetic.
 gem "bigdecimal", "~> 4.1"
+
+gem "base64", "~> 0.3.0"
